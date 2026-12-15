@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Gimnasio El Golpe Duro: entrenamiento de fuerza, boxeo y funcional en Lima.">
+<title>Nosotros | Gimnasio El Golpe Duro</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<!-- ===== CABECERA COMPARTIDA (position: sticky) ===== -->
+<header>
+ <a class="logo" href="index.html"><i class="fa-solid fa-dumbbell"></i> EL GOLPE DURO</a>
+ <nav><ul>
+  <li><a href="index.html">Inicio</a></li><li><a href="nosotros.html" class="activo">Nosotros</a></li><li><a href="contacto.html">Contacto</a></li>
+  <li><a class="btn-sec" href="#login"><i class="fa-solid fa-user"></i> Ingresar</a></li>
+ </ul></nav>
+</header>
+<main>
+<section>
+ <h1>Nuestra historia</h1>
+ <p>Fundado en 2015 por un grupo de boxeadores amateurs, <span class="destacado">El Golpe Duro</span> nació como un pequeño garaje con un saco y unas mancuernas. Hoy somos una comunidad de más de mil socios.</p>
+ <img class="img-filtro" src="img/nosotros.jpg" alt="Interior del Gimnasio El Golpe Duro con zona de pesas y ring de boxeo" width="900" height="450">
+</section>
+<section class="grid" style="max-width:1100px">
+ <article class="card"><h2>Misión</h2><p>Transformar vidas mediante el entrenamiento con disciplina y acompañamiento profesional.</p></article>
+ <article class="card"><h2>Visión</h2><p>Ser el gimnasio de referencia en Lima por resultados y comunidad.</p></article>
+</section>
+<section>
+ <h2>Valores</h2>
+ <ul class="valores">
+  <li><i class="fa-solid fa-fire"></i><strong>Disciplina</strong><span>Entrenar incluso cuando no hay ganas.</span></li>
+  <li><i class="fa-solid fa-handshake"></i><strong>Respeto</strong><span>Por cada socio, coach y espacio.</span></li>
+  <li><i class="fa-solid fa-mountain"></i><strong>Constancia</strong><span>Los resultados llegan con el tiempo.</span></li>
+  <li><i class="fa-solid fa-people-group"></i><strong>Compañerismo</strong><span>Nadie entrena solo en el Golpe Duro.</span></li>
+ </ul>
+</section>
+<section>
+ <h2>Proceso de trabajo</h2>
+ <ol class="pasos">
+  <li><strong>Evaluación física inicial</strong><span>Medimos tu punto de partida.</span></li>
+  <li><strong>Definición de objetivos</strong><span>Metas claras y realistas.</span></li>
+  <li><strong>Plan personalizado</strong><span>Rutina y nutrición a tu medida.</span></li>
+  <li><strong>Seguimiento mensual</strong><span>Ajustamos según tu progreso.</span></li>
+ </ol>
+</section>
+<section>
+ <h2>¿Por qué elegirnos?</h2>
+ <div class="grid">
+  <article class="card"><img class="card-img" src="img/coaches.jpg" alt="Coaches certificados del gimnasio guiando a un socio en la sala de pesas" width="600" height="400" loading="lazy"><i class="fa-solid fa-medal"></i><h3>Coaches certificados</h3><p>Profesionales que corrigen tu técnica y te acompañan en cada etapa.</p></article>
+  <article class="card"><img class="card-img" src="img/maquinas.jpg" alt="Zona de máquinas y pesas libres del gimnasio El Golpe Duro" width="600" height="400" loading="lazy"><i class="fa-solid fa-gears"></i><h3>Equipos modernos</h3><p>Máquinas de última generación con mantenimiento constante.</p></article>
+  <article class="card"><img class="card-img" src="img/comunidad.jpg" alt="Socios entrenando juntos con las máquinas del gimnasio" width="600" height="400" loading="lazy"><i class="fa-solid fa-users"></i><h3>Comunidad real</h3><p>Socios que se motivan entre sí y entrenan en equipo.</p></article>
+ </div>
+</section>
+</main>
+<!-- ===== PIE DE PÁGINA COMPARTIDO ===== -->
+<footer>
+ <p class="logo"><i class="fa-solid fa-dumbbell"></i> EL GOLPE DURO</p>
+ <ul>
+  <li><a href="index.html">Inicio</a></li><li><a href="nosotros.html">Nosotros</a></li><li><a href="contacto.html">Contacto</a></li>
+  <li><a href="https://www.instagram.com/" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i>Instagram</a></li>
+  <li><a href="https://www.facebook.com/" target="_blank" rel="noopener"><i class="fa-brands fa-facebook"></i>Facebook</a></li>
+ </ul>
+ <p><i class="fa-solid fa-location-dot"></i> Av. Arequipa 1234, Lima &nbsp; <i class="fa-solid fa-phone"></i> +51 999 999 999 &nbsp; <i class="fa-solid fa-envelope"></i> info@golpeduro.pe</p>
+ <p>&copy; 2026 Gimnasio El Golpe Duro</p>
+</footer>
+<!-- BOTÓN FLOTANTE (position: fixed) -->
+<a class="whatsapp" href="https://wa.me/51999999999" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+
+<!-- ===== SISTEMA DE LOGIN Y SUSCRIPCIÓN (sin JavaScript, ventanas con :target) ===== -->
+<div class="modal" id="login"><div class="modal-caja">
+ <a class="cerrar" href="#" aria-label="Cerrar"><i class="fa-solid fa-xmark"></i></a>
+ <form action="#bienvenida" method="get">
+  <h2>Iniciar sesión</h2>
+  <label for="l-correo">Correo electrónico</label>
+  <input type="email" id="l-correo" name="correo" placeholder="socio@correo.com" required>
+  <label for="l-clave">Contraseña</label>
+  <input type="password" id="l-clave" name="clave" minlength="8" required>
+  <button class="btn" type="submit"><i class="fa-solid fa-right-to-bracket"></i> Entrar</button>
+  <p>¿Aún no eres socio? <a class="enlace" href="#registro">Suscríbete aquí</a></p>
+ </form></div></div>
+
+<div class="modal" id="registro"><div class="modal-caja">
+ <a class="cerrar" href="#" aria-label="Cerrar"><i class="fa-solid fa-xmark"></i></a>
+ <form action="#bienvenida" method="get">
+  <h2>Crear cuenta y suscribirme</h2>
+  <label for="r-nombre">Nombre completo</label>
+  <input type="text" id="r-nombre" name="nombre" required minlength="3">
+  <label for="r-correo">Correo electrónico</label>
+  <input type="email" id="r-correo" name="correo" required>
+  <label for="r-clave">Contraseña (mín. 8 caracteres)</label>
+  <input type="password" id="r-clave" name="clave" minlength="8" required>
+  <label>Elige tu plan</label>
+  <div class="planes-radio">
+   <input type="radio" id="p1" name="plan" value="basico" required><label for="p1">Básico<br>S/ 79</label>
+   <input type="radio" id="p4" name="plan" value="boxeo"><label for="p4">Boxeo<br>S/ 99</label>
+   <input type="radio" id="p2" name="plan" value="pro" checked><label for="p2">Pro<br>S/ 119</label>
+   <input type="radio" id="p3" name="plan" value="elite"><label for="p3">Élite<br>S/ 169</label>
+  </div>
+  <button class="btn" type="submit"><i class="fa-solid fa-id-card"></i> Suscribirme</button>
+  <p>¿Ya tienes cuenta? <a class="enlace" href="#login">Inicia sesión</a></p>
+ </form></div></div>
+
+<div class="modal" id="bienvenida"><div class="modal-caja">
+ <a class="cerrar" href="#" aria-label="Cerrar"><i class="fa-solid fa-xmark"></i></a>
+ <div class="card destacada"><span class="etiqueta">SOCIO</span>
+  <i class="fa-solid fa-circle-check"></i>
+  <h2>¡Bienvenido al Golpe Duro!</h2>
+  <p>Tu acceso fue validado. Presenta tu DNI en recepción para activar tu membresía.</p>
+  <a class="btn" href="#">Ir al sitio</a></div></div></div>
+
+</body>
+</html>
